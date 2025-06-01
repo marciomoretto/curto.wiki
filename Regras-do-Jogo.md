@@ -86,9 +86,4 @@ A partida é composta por 5 rodadas, com número crescente de cartas por jogador
   - `int jogar_XXXXX(...)`: escolhe qual carta jogar.
 - Os jogadores competem em partidas automatizadas, e o desempenho é avaliado com base na pontuação final (menor penalidade total).
 
----
-
-## 📁 Entrega
-
-O arquivo de entrega deve ser:
 
