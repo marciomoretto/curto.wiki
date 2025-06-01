@@ -42,12 +42,12 @@ typedef enum {
 
 Define os quatro **naipes** do baralho, com valores inteiros automáticos a partir de `0`. A ordem **define a força dos naipes em caso de empate entre manilhas**:
 
-| Constante | Naipe   | Símbolo | Força (crescente) |
-|-----------|---------|---------|-------------------|
-| OUROS     | ♦       | ♢       | 0 (mais fraco)    |
-| ESPADAS   | ♠       |         | 1                 |
-| COPAS     | ♥       |         | 2                 |
-| PAUS      | ♣       |         | 3 (mais forte)    |
+| Constante | Símbolo | Força (crescente) |
+|-----------|---------|-------------------|
+| OUROS     | ♦       | 0 (mais fraco)    |
+| ESPADAS   | ♠       | 1                 |
+| COPAS     | ♥       | 2                 |
+| PAUS      | ♣       | 3 (mais forte)    |
 
 ---
 
