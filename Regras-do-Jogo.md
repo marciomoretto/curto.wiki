@@ -90,12 +90,13 @@ A partida é composta por 5 rodadas, com número crescente de cartas por jogador
 
 A seguir estão os principais arquivos de cabeçalho usados na implementação do jogo **Curto**. Cada um deles encapsula parte da lógica e estrutura do jogo, como cartas, baralho, rodadas e mãos dos jogadores.
 
-| Arquivo        | Descrição                              |
-|----------------|------------------------------------------|
-| [carta.h](#carta.h)        | Define a estrutura e os valores possíveis das cartas. |
-| [baralho.h](#baralho.h)    | Funções para embaralhar e distribuir cartas.         |
-| [mao.h](#mao.h)            | Manipulação da mão de cada jogador.                  |
-| [rodada.h](#rodada.h)      | Gerencia o estado e o andamento de uma rodada.       |
-| [jogo.h](#jogo.h)          | Coordena o fluxo completo de uma partida.            |
+| Arquivo        | Descrição                                              |
+|----------------|--------------------------------------------------------|
+| [carta.h](#cartah)       | Define a estrutura `Carta`, com valor e naipe, e declara cartas especiais. |
+| [baralho.h](#baralhoh)   | Funções para embaralhar e distribuir cartas aos jogadores.                 |
+| [mao.h](#maoh)           | Manipulação da mão do jogador: adicionar, remover, marcar carta usada.     |
+| [rodada.h](#rodadah)     | Gerencia o estado e as jogadas dentro de uma rodada.                        |
+| [jogo.h](#jogoh)         | Controla o andamento geral da partida, da rodada 1 à 5.                     |
+
 
 
