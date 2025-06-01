@@ -40,6 +40,7 @@ Este repositório contém a infraestrutura completa do jogo e as instruções pa
 | [mao.h](mao.h)           | Representa uma **mão** (jogada simultânea dos jogadores) e determina o vencedor. |
 | [rodada.h](rodada.h)     | Controla o estado de uma rodada: distribuição de cartas, manilha, ordem dos jogadores. |
 | [jogo.h](jogo.h)         | Gerencia o jogo completo: inicialização, rodadas, penalidades e resultado final. |
+| [Makefile](Makefile)     | Compila o programa. | 
 
 ---
 
