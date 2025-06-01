@@ -86,4 +86,16 @@ A partida é composta por 5 rodadas, com número crescente de cartas por jogador
   - `int jogar_XXXXX(...)`: escolhe qual carta jogar.
 - Os jogadores competem em partidas automatizadas, e o desempenho é avaliado com base na pontuação final (menor penalidade total).
 
+## 📂 Arquivos de Cabeçalho (`.h`)
+
+A seguir estão os principais arquivos de cabeçalho usados na implementação do jogo **Curto**. Cada um deles encapsula parte da lógica e estrutura do jogo, como cartas, baralho, rodadas e mãos dos jogadores.
+
+| Arquivo        | Descrição                              |
+|----------------|------------------------------------------|
+| [carta.h](#carta.h)        | Define a estrutura e os valores possíveis das cartas. |
+| [baralho.h](#baralho.h)    | Funções para embaralhar e distribuir cartas.         |
+| [mao.h](#mao.h)            | Manipulação da mão de cada jogador.                  |
+| [rodada.h](#rodada.h)      | Gerencia o estado e o andamento de uma rodada.       |
+| [jogo.h](#jogo.h)          | Coordena o fluxo completo de uma partida.            |
+
 
