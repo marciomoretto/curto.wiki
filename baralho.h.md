@@ -102,12 +102,40 @@ Carta c = comprar_carta(&b);
 
 ---
 
+### 8. A constante `USADA`
+
+A constante global `USADA` representa uma carta especial que **foi usada ou descartada**.  
+Ela é útil para sinalizar que uma posição da mão ou da mesa **não possui mais uma carta válida**.
+
+Ela é definida no arquivo `carta.c` como algo como:
+
+```c
+const Carta USADA = { .valor = -1, .naipe = -1 };
+```
+
+Você pode usar essa constante para **invalidar** cartas após jogá-las:
+
+```c
+mao[i] = USADA;
+```
+
+Ou para **verificar** se uma posição está livre:
+
+```c
+if (mao[i].valor == USADA.valor) {
+    // posição já foi usada
+}
+```
+
+---
+
 ## ✅ Conclusão
 
 O `baralho.h` organiza toda a lógica necessária para:
 - Construir o baralho inicial
 - Embaralhá-lo
 - Distribuir cartas de maneira controlada
+- Marcar cartas como usadas de forma explícita com `USADA`
 
 Tudo isso sem precisar conhecer os detalhes internos de como as cartas são armazenadas ou sorteadas.
 
@@ -119,3 +147,4 @@ Tudo isso sem precisar conhecer os detalhes internos de como as cartas são arma
 - Passagem de ponteiros para funções
 - Modularização em C
 - Conceito de pilha (topo do baralho)
+- Uso de constantes globais como marcadores especiais (`USADA`)
