@@ -92,11 +92,12 @@ A seguir estão os principais arquivos de cabeçalho usados na implementação d
 
 | Arquivo        | Descrição                                              |
 |----------------|--------------------------------------------------------|
-| [carta.h](#cartah)       | Define a estrutura `Carta`, com valor e naipe, e declara cartas especiais. |
-| [baralho.h](#baralhoh)   | Funções para embaralhar e distribuir cartas aos jogadores.                 |
-| [mao.h](#maoh)           | Manipulação da mão do jogador: adicionar, remover, marcar carta usada.     |
-| [rodada.h](#rodadah)     | Gerencia o estado e as jogadas dentro de uma rodada.                        |
-| [jogo.h](#jogoh)         | Controla o andamento geral da partida, da rodada 1 à 5.                     |
+| [carta.h](carta.h)       | Define a estrutura `Carta`, com valor e naipe, e declara cartas especiais. |
+| [baralho.h](baralho.h)   | Funções para embaralhar e distribuir cartas aos jogadores.                 |
+| [mao.h](mao.h)           | Manipulação da mão do jogador: adicionar, remover, marcar carta usada.     |
+| [rodada.h](rodada.h)     | Gerencia o estado e as jogadas dentro de uma rodada.                        |
+| [jogo.h](jogo.h)         | Controla o andamento geral da partida, da rodada 1 à 5.                     |
+
 
 
 
